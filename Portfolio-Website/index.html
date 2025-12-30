@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@100;300;400;500;600;700;900&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <title>Portfolio</title>
+</head>
+<body>
+<div id="top"></div>
+
+<nav>
+    <div class="left">
+        <a href="/">carl</a>
+    </div>
+
+    
+    <div class="right">
+        <a href="#top" class="home-btn">
+    <i class="fa-solid fa-house"></i>
+</a>
+
+        <button id="theme-toggle">
+            <i class="fa-solid fa-moon"></i>
+        </button>
+    </div>
+</nav>
+
+<main>
+
+    <section class="head-section">
+        <div class="text">
+            <h2>Hi I'm Carlo 👋</h2>
+            <p>
+                A passionate student who loves to code although not good,
+                but eager to learn and build new things with curiosity.
+            </p>
+
+            <div class="links">
+                <a href="#skills">
+                    <i class="fa-solid fa-code"></i>
+                    <span>Skills</span>
+                </a>
+                <a href="#projects">
+                     <i class="fa-solid fa-folder"></i>
+                    <span>projects</span>
+                </a>
+
+                <a href="#about">
+                    <i class="fa-solid fa-face-smile"></i>
+                    <span>About me</span>
+                </a>
+                <a href="#contact">
+                    <i class="fa-solid fa-phone"></i>
+                    <span>Contact</span>
+                </a>
+            </div>
+        </div>
+
+        <div class="headshot">
+            <img src="about me.jpg" alt="Carlo headshot">
+        </div>
+    </section>
+
+    <section id="skills" class="skills-section">
+        <h2>Skills</h2>
+        <div class="text">
+           I have a strong gaming skills that have helped me develop strategic thinking, quick descision-making, and adaptability
+           in different situation. i also possess leadership skills that allow me to guide, motivate, and work effectively with a team.
+           in addition, i am a problem solver who can analyze challenges, think critically, and find practical solution under pressure.
+          With a little experience with HTML, PYTHON, and C programming,
+        </div>
+
+        <div class="cells">
+            <div class="cell">
+                <img src="html.png" alt="">
+                <span><h3>HTML</h3></span>
+            </div>
+            <div class="cell">
+                <img src="c.png" alt="">
+                <span><h3>C</h3></span>
+            </div>
+            <div class="cell">
+                <img src="python.png" alt="">
+                <span><h3>PYTHON</h3></span>
+            </div>
+        
+            
+        </div>
+    </section>
+
+<section id="projects" class="projects-section">
+    <h2>Projects</h2>
+    <div class="text">
+        Here are some projects I have worked on in my 1st year. first is our podcast in porpusive communication where we make a podcast interview and im one of the interviewee where we tackle about life but with script.
+        next is our fathpit performance where im one of the presentor for the compliance of our practical performance. then the last picture is when we go to the naungan for our drr sub but i wasn't able to come so they made 
+        me a bird just to complete our project photo.
+    </div>
+
+    <div class="cells">
+        <div class="cell">
+            <img src="podcast.png" alt="">
+            <span>Podcast Interview📣🎦</span>
+        </div>
+        <div class="cell">
+            <img src="pathfit.png" alt="">
+            <span>Pathfit Performance👯‍♂️</span>
+        </div>
+        <div class="cell">
+            <img src="naungan.png" alt="">
+            <span>Drr Project📂</span>
+        </div>
+    </div>
+</section>
+
+    <section id="about" class="about-section">
+        <h2>About Me</h2>
+
+        <div class="group">
+            <div class="person-detail">
+                <img src="grad.jpg" alt="">
+                <h3>Carlo Cataag</h3>
+                <p>The eager learner and creative problem solver💡💡</p>
+            </div>
+
+            <div class="text">
+                I am Carlo Cataag, 19 years old, currently a 2nd-year BSIT student at
+                Eastern Visayas State University. I enjoy singing, dancing, sports,
+                and online games. I'd also love to help others who needs help. I am known for my expressive gestures and lively
+                personality, which ome people may find unusual, but it reflects my creativity and confidence. My goal is to continuously learn and grow professionally.
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact-section">
+        <h2>Contact</h2>
+
+        <div class="group">
+            <div class="text">
+                Got some ideas💡, projects📁, or just want to say hi👋?
+                Feel free to message me!📝
+            </div>
+
+            <form>
+                <label for="name">Name</label>
+                <input type="text" id="name">
+
+                <label for="email">Email</label>
+                <input type="email" id="email">
+
+                <label for="message">Message</label>
+                <textarea id="message" rows="6"></textarea>
+
+                <button type="submit">Send Message</button>
+            </form>
+
+            <div class="contact-socials">
+        
+                 <span class="follow-text">Contact Me</span>
+
+                <a href="tel:+639531176869">
+                     <i class="fa-solid fa-phone"></i>
+                </a>
+                <a href="https://www.facebook.com/search/top/?=carlo cataag" target="_blank">
+                    <i class="fa-brands fa-facebook"></i>
+                </a>
+                <a href="https://www.youtube.com/@carlocataag-h4x" target="_blank">
+                    <i class="fa-brands fa-youtube"></i>
+                </a>
+                <a href="mailto:cataagcarlo1@gmail.com">
+                    <i class="fa-solid fa-envelope"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
